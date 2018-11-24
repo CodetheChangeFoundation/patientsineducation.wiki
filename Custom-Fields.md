@@ -1,6 +1,6 @@
 ## Custom fields used on the website
 
-Content of the custom fields can be changed by navigating to the appropriate page on the wordpress admin page, scrolling until you see the custom field, making sure the field is enabled (check "enable"), and editing the content of the field. To hide a field, disable it by navigating to the appropriate page on the wordpress admin page, scrolling until you see the custom field, and unchecking enable. To save any changes, click "Update" on the top right.   
+Content of the custom fields can be changed by navigating to the appropriate page on the wordpress admin page, scrolling until you see the custom field, making sure the field is enabled (check box), and editing the content of the field. To hide a field, disable it by navigating to the appropriate page on the wordpress admin page, scrolling until you see the custom field, and unchecking enable. To save any changes, click "Update" on the top right.   
 
 ## Paragraph
 Paragraph title and content on the Home and About pages. The section template is under template-parts/paragraph.php. No css was used for this.  
@@ -49,7 +49,7 @@ There are 13 fields:
 * Enable Four Icon Section (True/False)
   * id: enable_four_icon_section_cf 
 
-Note that the fields below are combinations of (Image/Title/Text) for (Top Left/Top Right/Bottom Left/Bottom Right) part
+Note that the fields below are combinations of (Image/Title/Text) for (Top Left/Top Right/Bottom Left/Bottom Right) parts
 * Top Left Image (Image)
   * id: fi_top_left_image
 * Top Left Title (Text)
