@@ -1,3 +1,4 @@
+**Description:**<br>
 The footer appears on every page, and consists of three columns (Patients in Education description, Address, and Contact Info).
 The pre-footer is a grey box located above the footer, and contains one line of text, which can be used to display a desired message on all pages.
 
