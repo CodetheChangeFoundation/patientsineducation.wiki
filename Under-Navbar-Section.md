@@ -4,4 +4,7 @@ The under-navbar section is displayed on all pages except for the main page. It 
 Editing the title and/or paragraph displayed is done through the page editor in the Wordpress admin panel.
 
 **For developers:**<br>
-There is a horizontal line > <hr>> separating the under-navbar section from the navbar which is located above.
+The code to generate the under-navbar section is located in index.php.
+The gradient background and wavy line are created with an SVG file, located in /assets/svg/under-navbar.svg. This is linked to via style.css.
+There is a white horizontal line separating the under-navbar section from the navbar which is located above.
+
