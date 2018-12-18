@@ -75,4 +75,13 @@ Note that the fields below are combinations of (Image/Title/Text) for (Top Left/
 * Bottom Right Text (Wysiwyg Editor)
   * id: fi_bottom_right_text
 
+## Project Description
+Project description on the Engagement page. The section template is under content.php. The corresponding css is in startertheme.css.  
+
+There are 2 fields:
+* Leading Sentence (Text)
+  * id: leading_sentence
+* Paragraph (Text area)
+  * id: paragraph
+
 </details>
