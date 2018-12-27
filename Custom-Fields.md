@@ -84,4 +84,25 @@ There are 2 fields:
 * Paragraph (Text area)
   * id: paragraph
 
+## More About PIE
+More about PIE on the About us page. The section template is under template-parts/more-about-pie.php. The corresponding css is in startertheme.css.  
+
+There are 4 fields:
+* More about us 1 (Group)
+  * id: more_about_us_1
+* More about us 2 (Group)
+  * id: more_about_us_2
+* More about us 3 (Group)
+  * id: more_about_us_3
+* More about us 4 (Group)
+  * id: more_about_us_4
+
+Note that each group contains 3 fields:
+* Thumbnail (Image)
+  * id: thumbnail
+* Title (Text)
+  * id: title
+* Content (Text Area)
+  * id: content
+
 </details>
