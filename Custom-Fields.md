@@ -70,10 +70,61 @@ Note that the fields below are combinations of (Image/Title/Text) for (Top Left/
   * id: fi_bottom_left_text
 * Bottom Right Image (Image)
   * id: fi_bottom_right_image
-* Bottom Right TItle (Text)
+* Bottom Right Title (Text)
   * id: fi_bottom_right_title
 * Bottom Right Text (Wysiwyg Editor)
   * id: fi_bottom_right_text
+
+## Organizations we work with
+Four icon section on the Members page. The section template is under template-parts/organizations-section.php. The corresponding css is in startertheme.css.
+
+There are 22 fields:
+* Enable Organizations Section Content (True/False)
+  * id: enable_organizations_section_content_cf 
+* Organizations Title (Text)
+  * id: os_organizations_title
+* Organization Subtitle Left (Text)
+  * id: os_organization_subtitle_left
+* Organization Subtitle Right (Text)
+  * id: os_organization_subtitle_right
+
+Note that the fields below are (Image/Text/Url) for each organization
+* Organization Image 1 (Image)
+  * id: os_organization_image_1
+* Organization Name 1 (Text)
+  * id: os_organization_name_1
+* Organization Website 1 (Url)
+  * id: os_organization_website_1
+* Organization Image 2 (Image)
+  * id: os_organization_image_2
+* Organization Name 2 (Text)
+  * id: os_organization_name_2
+* Organization Website 2 (Url)
+  * id: os_organization_website_2
+* Organization Image 3 (Image)
+  * id: os_organization_image_3
+* Organization Name 3 (Text)
+  * id: os_organization_name_3
+* Organization Website 3 (Url)
+  * id: os_organization_website_3
+* Organization Image 4 (Image)
+  * id: os_organization_image_4
+* Organization Name 4 (Text)
+  * id: os_organization_name_4
+* Organization Website 4 (Url)
+  * id: os_organization_website_4
+* Organization Image 5 (Image)
+  * id: os_organization_image_5
+* Organization Name 5 (Text)
+  * id: os_organization_name_5
+* Organization Website 5 (Url)
+  * id: os_organization_website_5
+* Organization Image 6 (Image)
+  * id: os_organization_image_6
+* Organization Name 6 (Text)
+  * id: os_organization_name_6
+* Organization Website 6 (Url)
+  * id: os_organization_website_6
 
 ## Project Description
 Project description on the Engagement page. The section template is under content.php. The corresponding css is in startertheme.css.  
