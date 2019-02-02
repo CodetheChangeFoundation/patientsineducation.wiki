@@ -1,5 +1,5 @@
-### Description
+### Description:
 TBD
 
-### For Developers
+### For developers:
 TBD
