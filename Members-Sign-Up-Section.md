@@ -6,7 +6,7 @@ The Member Sign Up form is displayed on the Members page and allows users to sig
 4. View all members or click "Export" to download an excel file with more information
 
 ### For developers:
-Using Custom Form 7 plugin to create the sign up form and using Flamingo plugin to store the responses into the Wordpress database. The current code used to generate the form is:
+Using Custom Form 7 plugin to create the sign up form and using Flamingo plugin to store the responses into the Wordpress database. To change the form, you will need to change the code from the Contact Form 7 plugin. The current code used to generate the form is:
 ```html
 <div class="">
     <div class="row">
