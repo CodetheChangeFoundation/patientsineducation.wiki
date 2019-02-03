@@ -10,10 +10,10 @@ The template which displays the form is located at `template-parts/member-sign-u
 ```html
 <div class="">
     <div class="row">
-        <div class="col-12 col-md-6">
-            <div class="form-group">[text* member-name class:form-control placeholder "Name"]</div>
-            <div class="form-group">[email* email class:form-control placeholder "Email"]</div>
-            <div class="form-group">[tel phone-number class:form-control placeholder "Phone"]</div>
+        <div class="col-12 col-md-6 d-flex align-content-between flex-wrap">
+            <div class="form-group w-100">[text* member-name class:form-control placeholder "Name"]</div>
+            <div class="form-group w-100">[email* email class:form-control placeholder "Email"]</div>
+            <div class="form-group w-100">[tel phone-number class:form-control placeholder "Phone"]</div>
         </div>
         <div class="col-12 col-md-6">
             <div class="form-group">[textarea message class:form-control rows:6 placeholder "Message"]</div>
