@@ -11,7 +11,7 @@
 * Contact Us Page
   * [Contact Forms](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Contact-Forms)
 * Footer
-  * [Footer and Pre-Footer](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Footer-and-Pre-Footer)
+  * [Footer and Pre Footer](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Footer-and-Pre-Footer)
 * Global Elements
   * [Under Navbar Section](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Under-Navbar-Section)
   * [Custom Fields](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Custom-Fields)
