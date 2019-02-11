@@ -46,7 +46,7 @@ The current code for the three forms is:<br>
   <br>[submit class:btn class:btn-primary]
 </div>
 ```
-**Request for Volunteer form code:**
+**Request for Volunteers form code:**
 ```
 <div class="container-fluid m-0">
   <br>   
