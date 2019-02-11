@@ -9,9 +9,10 @@ Additionally, the forms themselves are saved in an XML file, and must be importe
 After import, ensure that the e-mail addresses listed for all three forms are correct and up-to-date.
 Navigation between the three forms is accomplished using the nav-tabs feature in Bootstrap.
 
-The current code for the three forms is:
-Request for Patients form code:
-`<div class="container-fluid m-0">
+The current code for the three forms is:<br>
+**Request for Patients form code:**
+```
+<div class="container-fluid m-0">
   <br>   
   <strong>Basic Information:</strong>
   <div class="row">
@@ -43,9 +44,11 @@ Request for Patients form code:
 [checkbox fit-info free_text use_label_element "Health condition/diagnosis" "Any health or other issues that would require special accomodation" "Prior relevant experience" "Other:"]
   <label>Deadline for volunteers to apply:<br> [date deadline min:2019-01-01] </label>
   <br>[submit class:btn class:btn-primary]
-</div>`
-Request for Volunteer form code:
-`<div class="container-fluid m-0">
+</div>
+```
+**Request for Volunteer form code:**
+```
+<div class="container-fluid m-0">
   <br>   
   <strong>Basic Information:</strong>
   <div class="row">
@@ -74,9 +77,11 @@ Request for Volunteer form code:
 [checkbox fit-info free_text use_label_element "Any health or other issues that would require special accomodation" "Prior relevant experience" "Other:"]
   <label>Deadline for volunteers to apply:<br> [date deadline min:2019-01-01] </label>
   <br>[submit class:btn class:btn-primary]
-</div>`
-General Inquiry form code:
-`<div class="container-fluid m-0">
+</div>
+```
+**General Inquiry form code:**
+```
+<div class="container-fluid m-0">
   <br>
   <div class="row">
     <div class="col"><label>Name:<br> [text* cf-name] </label></div>
@@ -87,4 +92,5 @@ General Inquiry form code:
   </div>
   <br><label>Your inquiry:<br> [textarea* inquiry 50x6] </label>
   <br>[submit class:btn class:btn-primary]
-</div>`
+</div>
+```
