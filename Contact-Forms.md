@@ -232,7 +232,7 @@ flamingo_subject: "New Request for Volunteers"
 * Message Body
   ```
   From: [full-name] <[email-address]> <[phone-number]>
-  Subject: [New General Inquiry]
+  Subject: New General Inquiry
 
   Message Body:
   [inquiry]
