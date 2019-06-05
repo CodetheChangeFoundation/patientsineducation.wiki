@@ -22,7 +22,28 @@ The template which displays the form is located at `template-parts/member-sign-u
   </div>
 </div>
 ```
-To get the form to work with Flamingo, options in the `Additional Settings` tab are required:
+### Mail
+* Subject
+  ```
+  New Member Sign Up from [member-name]
+   ```
+* Additional Headers
+  ```
+  Reply-To: [email]
+   ```
+* Message Body
+  ```
+  From: [member-name] <[email]> <[phone-number]>
+  Subject: New Member Sign Up
+
+  Message Body:
+  [message]
+
+  -- 
+  This e-mail was sent from the general inquiry form on the Patients in Education website.
+  ```
+
+## Additional Settings
 ```
 flamingo_email: "[email]"
 flamingo_name: "[member-name]"
