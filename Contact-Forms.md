@@ -95,6 +95,48 @@ The current code for the three forms is:
   [submit class:btn class:btn-primary]
 </div>
 ```
+### Mail
+* Subject
+  ```
+  New Request for Patients from [full-name]
+   ```
+* Additional Headers
+  ```
+  Reply-To: [email-address]
+   ```
+* Message Body
+  ```
+  Basic Information
+  
+  Name: [full-name]
+  Organization: [organization]
+  Phone Number: [phone-number]
+  Email: [email-address]
+  Website: [website]
+  
+  Request Information
+  
+  Number of Patients/Clients needed: [number-of-patients-needed]
+  
+  Aim/Learning Objectives: [aim-and-objectives]
+  
+  Type of engagement: [activity-type]
+  
+  Participation (What will they be asked to do?): [participation]
+  
+  Background (What skills, experience, health conditions are required to participate?): [background]
+  
+  Commitment/Time (e.g. specify dates/times they are needed): [commitment-and-time]
+  
+  Reimbursement (Please indicate if you are able to provide anything to the volunteers in return for their participation such as honoraria, refreshments, parking, etc.): [reimbursement]
+  
+  What information would you like applicants to provide to help you determine if they are a good fit?: [fit-info]
+  
+  Deadline for volunteers to apply: [deadline]
+  
+  -- 
+  This e-mail was sent from the request for patients form on the Patients in Education website.
+  ```
 ### Additional Settings
 ```
 flamingo_email: "[email-address]"
