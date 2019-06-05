@@ -1,16 +1,16 @@
-**Description:**<br>
+# Description
 There are three contact forms: Request for Patients, Request for Volunteers, and General Inquiry. 
 All three forms are displayed on the Contact Us page.
 The site admin can control which of the forms are displayed via Custom Fields for each form. There are visible when the Contact Us page is edited.
 
-**For developers:**<br>
+# For developers
 The forms are customized via the Contact Forms 7 plugin. This plugin must be installed and enabled in the user's Wordpress installation.
 Additionally, the forms themselves are saved in an XML file, and must be imported via Tools -> Import -> WordPress Importer.
 After import, ensure that the e-mail addresses listed for all three forms are correct and up-to-date.
 Navigation between the three forms is accomplished using the nav-tabs feature in Bootstrap.
 
-The current code for the three forms is:<br>
-**Request for Patients form code:**
+The current code for the three forms is:
+## Request for Patients form code
 ```html
 <div class="container-fluid m-0 mt-3">
   <h4>Basic Information</h4>
@@ -95,13 +95,13 @@ The current code for the three forms is:<br>
   [submit class:btn class:btn-primary]
 </div>
 ```
-To get the form to work with Flamingo, options in the `Additional Settings` tab are required:
+### Additional Settings
 ```
 flamingo_email: "[email-address]"
 flamingo_name: "[full-name]"
 flamingo_subject: "New Request for Patients"
 ```
-**Request for Volunteers form code:**
+## Request for Volunteers form code
 ```html
 <div class="container-fluid m-0 mt-3">
   <h4>Basic Information</h4>
@@ -182,14 +182,14 @@ flamingo_subject: "New Request for Patients"
   [submit class:btn class:btn-primary]
 </div>
 ```
-To get the form to work with Flamingo, options in the `Additional Settings` tab are required:
+### Additional Settings
 ```
 flamingo_email: "[email-address]"
 flamingo_name: "[full-name]"
 flamingo_subject: "New Request for Volunteers"
 ```
 
-**General Inquiry form code:**
+## General Inquiry form code
 ```html
 <div class="container-fluid m-0 mt-3">
   <h4>General Inquiry</h4>
@@ -220,7 +220,7 @@ flamingo_subject: "New Request for Volunteers"
   [submit class:btn class:btn-primary]
 </div>
 ```
-Configuring the `Mail` tab:
+### Mail
 * Subject
   ```
   New General Inquiry from [full-name]
@@ -241,7 +241,7 @@ Configuring the `Mail` tab:
   This e-mail was sent from the general inquiry form on the Patients in Education website.
   ```
 
-To get the form to work with Flamingo, options in the `Additional Settings` tab are required:
+### Additional Settings
 ```
 flamingo_email: "[email-address]"
 flamingo_name: "[full-name]"
