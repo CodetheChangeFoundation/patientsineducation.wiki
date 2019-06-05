@@ -11,86 +11,218 @@ Navigation between the three forms is accomplished using the nav-tabs feature in
 
 The current code for the three forms is:<br>
 **Request for Patients form code:**
-```
-<div class="container-fluid m-0">
-  <br>   
-  <strong>Basic Information:</strong>
-  <div class="row">
-    <div class="col"><label>Name:<br> [text* cf-name] </label></div>
-    <div class="col"><label>Organization:<br> [text org] </label></div>
+```html
+<div class="container-fluid m-0 mt-3">
+  <h4>Basic Information</h4>
+
+  <div class="form-row">
+    <div class="col-12 col-md-6 my-3">
+      <label for="full-name">Name*</label>
+      [text* full-name class:form-control id:full-name placeholder "Full Name (Ex. John Doe)"]
+    </div>
+    <div class="col-12 col-md-6 my-3">
+      <label for="organization">Organization*</label>
+      [text* organization class:form-control id:organization placeholder "Organization Name"]
+    </div>
   </div>
-  <div class="row">
-    <div class="col"><label>Phone Number:<br> [tel phone] </label></div>
-    <div class="col"><label>Email Address:<br> [email* email] </label></div>
+
+  <div class="form-row">
+    <div class="col-12 col-md-6 my-3">
+      <label for="phone-number">Phone Number</label>
+      [tel phone-number class:form-control id:phone-number placeholder "Phone Number (Ex. 123-456-7890)"]
+    </div>
+    <div class="col-12 col-md-6 my-3">
+      <label for="email-address">Email Address*</label>
+      [email* email-address class:form-control id:email-address placeholder "Email Address (Ex. johndoe@example.com)"]
+    </div>
   </div>
-  <div class="row">
-    <div class="col"><label>Website Link:<br> [text website] </label></div>
+  
+  <div class="form-row">
+    <div class="col-12 col-md-6 my-3">
+      <label for="website">Website Link</label>
+      [url website class:form-control id:website placeholder "Organization Website"]
+    </div>
   </div>
-  <br>
-  <strong>Request Information:</strong>
-  <div class="row">
-    <div class="col"><label>Number of Patients/Clients needed:<br> [number num-pat min:1] </label></div>
-    <div class="col"><label>Aim/Learning Objectives:<br> [text aim] </label></div>
+  
+  <h4>Request Information</h4>
+
+  <div class="form-row">
+    <div class="col-12 col-md-6 my-3">
+      <label for="number-of-patients-needed">Number of Patients/Clients needed*</label>
+      [number* number-of-patients-needed min:1 class:form-control id:number-of-patients-needed "0"]
+    </div>
+    <div class="col-12 col-md-6 my-3">
+      <label for="aim-and-objectives">Aim/Learning Objectives*</label>
+      [text* aim-and-objectives class:form-control id:aim-and-objectives]
+    </div>
   </div>
-  <br><label>Please select the type of engagement that best reflects your activity:</label>
-[checkbox activity-type use_label_element "Patients create learning material: patients involved in creating learning materials used by faculty." "Standardized or Volunteer Patients: standardized volunteer patients in a clinical setting teach and assess communication and clinical skills." "Patient shares their experience: patient shares their experience with students within a faculty-directed curriculum." "Patients teach & assess students: patient-teacher(s) are involved in teaching or evaluating students." "Patients as equal partners: patient-teacher(s) as equal partners in student education, evaluation and curriculum development." "Institutional decision making: patients involved at institutional level in addition to sustained involvement as patient-teacher(s) in education, evaluation and curriculum development."]
-  <label>Participation (What will they be asked to do?):<br> [textarea participation 50x6] </label>
-  <label>Background (What skills, experience, health conditions are required to participate?):<br> [textarea background 50x6] </label>
-  <label>Commitment/Time (e.g. specify dates/times they are needed):<br> [textarea commitment 50x6] </label>
-  <label>Reimbursement (Please indicate if you are able to provide anything to the volunteers in return for their participation such as honoraria, refreshments, parking, etc.):<br> [textarea reimbursement 50x6] </label><br>
-  <label>Location:</label>
-[checkbox location free_text use_label_element "UBC, Vancouver Campus" "Diamond Health Care Centre" "Vancouver General Hospital" "Other:"]
-  <label>What information would you like applicants to provide to help you determine if they are a good fit?</label>
-[checkbox fit-info free_text use_label_element "Health condition/diagnosis" "Any health or other issues that would require special accomodation" "Prior relevant experience" "Other:"]
-  <label>Deadline for volunteers to apply:<br> [date deadline min:2019-01-01] </label>
-  <br>[submit class:btn class:btn-primary]
+
+  <div class="form-group my-4">
+    <label for="activity-type">Please select the type of engagement that best reflects your activity*</label>
+    [checkbox* activity-type id:activity-type use_label_element "Patients create learning material: patients involved in creating learning materials used by faculty." "Standardized or Volunteer Patients: standardized volunteer patients in a clinical setting teach and assess communication and clinical skills." "Patient shares their experience: patient shares their experience with students within a faculty-directed curriculum." "Patients teach & assess students: patient-teacher(s) are involved in teaching or evaluating students." "Patients as equal partners: patient-teacher(s) as equal partners in student education, evaluation and curriculum development." "Institutional decision making: patients involved at institutional level in addition to sustained involvement as patient-teacher(s) in education, evaluation and curriculum development."]
+  </div>
+
+  <div class="form-group my-4">
+    <label for="participation">Participation (What will they be asked to do?)*</label>
+    [textarea* participation 50x6 class:form-control id:participation]
+  </div>
+
+  <div class="form-group my-4">
+    <label for="background">Background (What skills, experience, health conditions are required to participate?)*</label>
+    [textarea* background 50x6 class:form-control id:background]
+  </div>
+
+  <div class="form-group my-4">
+    <label for="commitment-and-time">Commitment/Time (e.g. specify dates/times they are needed)*</label>
+    [textarea* commitment-and-time 50x6 class:form-control id:commitment-and-time]
+  </div>
+
+  <div class="form-group my-4">
+    <label for="reimbursement">Reimbursement (Please indicate if you are able to provide anything to the volunteers in return for their participation such as honoraria, refreshments, parking, etc.)*</label>
+    [textarea* reimbursement 50x6 class:form-control id:reimbursement]
+  </div>
+  
+  <div class="form-group my-4">
+    <label for="fit-info">What information would you like applicants to provide to help you determine if they are a good fit?*</label>
+    [checkbox* fit-info id:fit-info free_text use_label_element "Any health or other issues that would require special accommodation" "Prior relevant experience" "Other:"]
+  </div>
+
+  <div class="form-group my-4">
+    <label for="deadline">Deadline for volunteers to apply*</label>
+    [date* deadline min:2019-01-01 class:form-control id:deadline]
+  </div>
+
+  [submit class:btn class:btn-primary]
 </div>
+```
+To get the form to work with Flamingo, options in the `Additional Settings` tab are required:
+```
+flamingo_email: "[email-address]"
+flamingo_name: "[full-name]"
+flamingo_subject: "New Request for Patients"
 ```
 **Request for Volunteers form code:**
-```
-<div class="container-fluid m-0">
-  <br>   
-  <strong>Basic Information:</strong>
-  <div class="row">
-    <div class="col"><label>Name:<br> [text* cf-name] </label></div>
-    <div class="col"><label>Organization:<br> [text org] </label></div>
+```html
+<div class="container-fluid m-0 mt-3">
+  <h4>Basic Information</h4>
+
+  <div class="form-row">
+    <div class="col-12 col-md-6 my-3">
+      <label for="full-name">Name*</label>
+      [text* full-name class:form-control id:full-name placeholder "Full Name (Ex. John Doe)"]
+    </div>
+    <div class="col-12 col-md-6 my-3">
+      <label for="organization">Organization*</label>
+      [text* organization class:form-control id:organization placeholder "Organization Name"]
+    </div>
   </div>
-  <div class="row">
-    <div class="col"><label>Phone Number:<br> [tel phone] </label></div>
-    <div class="col"><label>Email Address:<br> [email* email] </label></div>
+
+  <div class="form-row">
+    <div class="col-12 col-md-6 my-3">
+      <label for="phone-number">Phone Number</label>
+      [tel phone-number class:form-control id:phone-number placeholder "Phone Number (Ex. 123-456-7890)"]
+    </div>
+    <div class="col-12 col-md-6 my-3">
+      <label for="email-address">Email Address*</label>
+      [email* email-address class:form-control id:email-address placeholder "Email Address (Ex. johndoe@example.com)"]
+    </div>
   </div>
-  <div class="row">
-    <div class="col"><label>Website Link:<br> [text website] </label></div>
+  
+  <div class="form-row">
+    <div class="col-12 col-md-6 my-3">
+      <label for="website">Website Link</label>
+      [url website class:form-control id:website placeholder "Organization Website"]
+    </div>
   </div>
-  <br>
-  <strong>Request Information:</strong>
-  <div class="row">
-    <div class="col"><label>Number of Volunteers needed:<br> [number num-vol min:1] </label></div>
+  
+  <h4>Request Information</h4>
+
+  <div class="form-row">
+    <div class="col-12 col-md-6 my-3">
+      <label for="number-of-volunteers-needed">Number of volunteers needed*</label>
+      [number* number-of-volunteers-needed min:1 class:form-control id:number-of-volunteers-needed "0"]
+    </div>
   </div>
-  <br><label>Participation (What will volunteers be asked to do?):<br> [textarea participation 50x6] </label>
-  <label>Background (What skills, or experience are required to volunteer?):<br> [textarea background 50x6] </label>
-  <label>Commitment/Time (Specify dates/times volunteers are needed):<br> [textarea commitment 50x6] </label>
-  <label>Reimbursement (Please indicate if you are able to provide anything to the volunteers in return for their participation such as honoraria, refreshments, parking, etc.):<br> [textarea reimbursement 50x6] </label><br>
-  <label>Location:</label>
-[checkbox location free_text use_label_element "UBC, Vancouver Campus" "Diamond Health Care Centre" "Vancouver General Hospital" "Other:"]
-  <label>What information would you like applicants to provide to help you determine if they are a good fit?</label>
-[checkbox fit-info free_text use_label_element "Any health or other issues that would require special accomodation" "Prior relevant experience" "Other:"]
-  <label>Deadline for volunteers to apply:<br> [date deadline min:2019-01-01] </label>
-  <br>[submit class:btn class:btn-primary]
+
+  <div class="form-group my-4">
+    <label for="participation">Participation (What will they be asked to do?)*</label>
+    [textarea* participation 50x6 class:form-control id:participation]
+  </div>
+
+  <div class="form-group my-4">
+    <label for="background">Background (What skills, experience, health conditions are required to participate?)*</label>
+    [textarea* background 50x6 class:form-control id:background]
+  </div>
+
+  <div class="form-group my-4">
+    <label for="commitment-and-time">Commitment/Time (e.g. specify dates/times they are needed)*</label>
+    [textarea* commitment-and-time 50x6 class:form-control id:commitment-and-time]
+  </div>
+
+  <div class="form-group my-4">
+    <label for="reimbursement">Reimbursement (Please indicate if you are able to provide anything to the volunteers in return for their participation such as honoraria, refreshments, parking, etc.)*</label>
+    [textarea* reimbursement 50x6 class:form-control id:reimbursement]
+  </div>
+  
+  <div class="form-group my-4">
+    <label for="location">Location*</label>
+    [checkbox* location id:location free_text use_label_element "UBC, Vancouver Campus" "Diamond Health Care Centre" "Vancouver General Hospital" "Other:"]
+  </div>
+
+  <div class="form-group my-4">
+    <label for="fit-info">What information would you like applicants to provide to help you determine if they are a good fit?*</label>
+    [checkbox* fit-info id:fit-info free_text use_label_element "Any health or other issues that would require special accommodation" "Prior relevant experience" "Other:"]
+  </div>
+
+  <div class="form-group my-4">
+    <label for="deadline">Deadline for volunteers to apply*</label>
+    [date* deadline min:2019-01-01 class:form-control id:deadline]
+  </div>
+
+  [submit class:btn class:btn-primary]
 </div>
 ```
+To get the form to work with Flamingo, options in the `Additional Settings` tab are required:
+```
+flamingo_email: "[email-address]"
+flamingo_name: "[full-name]"
+flamingo_subject: "New Request for Volunteers"
+```
+
 **General Inquiry form code:**
-```
-<div class="container-fluid m-0">
-  <br>
-  <div class="row">
-    <div class="col"><label>Name:<br> [text* cf-name] </label></div>
-    <div class="col"><label>Phone Number:<br> [tel phone] </label></div>
+```html
+<div class="container-fluid m-0 mt-3">
+  <h4>General Inquiry</h4>
+
+  <div class="form-row">
+    <div class="col-12 col-md-6 my-3">
+      <label for="full-name">Name*</label>
+      [text* full-name class:form-control id:full-name placeholder "Full Name (Ex. John Doe)"]
+    </div>
+    <div class="col-12 col-md-6 my-3">
+      <label for="phone-number">Phone Number</label>
+      [tel phone-number class:form-control id:phone-number placeholder "Phone Number (Ex. 123-456-7890)"]
+    </div>
   </div>
-  <div class="row">
-    <div class="col"><label>Email Address:<br> [email* email] </label></div>
+
+  <div class="form-row">
+    <div class="col-12 my-3">
+      <label for="email-address">Email Address*</label>
+      [email* email-address class:form-control id:email-address placeholder "Email Address (Ex. johndoe@example.com)"]
+    </div>
   </div>
-  <br><label>Your inquiry:<br> [textarea* inquiry 50x6] </label>
-  <br>[submit class:btn class:btn-primary]
+  
+  <div class="form-group my-4">
+    <label for="inquiry">Your inquiry*</label>
+    [textarea* inquiry 50x6 class:form-control id:inquiry]
+  </div>
+
+  [submit class:btn class:btn-primary]
 </div>
+```
+To get the form to work with Flamingo, options in the `Additional Settings` tab are required:
+```
+flamingo_email: "[email-address]"
+flamingo_name: "[full-name]"
+flamingo_subject: "New Inquiry"
 ```
