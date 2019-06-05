@@ -1,11 +1,11 @@
-### Description:
+# Description:
 The Member Sign Up form is displayed on the Members page and allows users to sign up and become "Members". To view and export all members: 
 1. Navigate to the "Flamingo" tab from the sidebar in the Wordpress admin panel
 2. Click on the "Inbound Messages" sub section
 3. Select "Member Sign Up" from the channels dropdown and click "Filter"
 4. View all members or click "Export" to download an excel file with more information
 
-### For developers:
+## For developers:
 The template which displays the form is located at `template-parts/member-sign-up.php`. However, the majority of the form is generated with the Custom Form 7 plugin and the Flamingo plugin is used to store the responses into the Wordpress database. To change the form, you will need to change the code from the Contact Form 7 plugin. The current code used to generate the form is:
 ```html
 <div class="row">
@@ -43,7 +43,7 @@ The template which displays the form is located at `template-parts/member-sign-u
   This e-mail was sent from the general inquiry form on the Patients in Education website.
   ```
 
-## Additional Settings
+### Additional Settings
 ```
 flamingo_email: "[email]"
 flamingo_name: "[member-name]"
