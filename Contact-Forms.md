@@ -220,6 +220,27 @@ flamingo_subject: "New Request for Volunteers"
   [submit class:btn class:btn-primary]
 </div>
 ```
+Configuring the `Mail` tab:
+* Subject
+  ```
+  New General Inquiry from [full-name]
+   ```
+* Additional Headers
+  ```
+  Reply-To: [email-address]
+   ```
+* Message Body
+  ```
+  From: [full-name] <[email-address]> <[phone-number]>
+  Subject: [New General Inquiry]
+
+  Message Body:
+  [inquiry]
+
+  -- 
+  This e-mail was sent from the general inquiry form on the Patients in Education website.
+  ```
+
 To get the form to work with Flamingo, options in the `Additional Settings` tab are required:
 ```
 flamingo_email: "[email-address]"
