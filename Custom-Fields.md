@@ -156,4 +156,42 @@ Note that each group contains 3 fields:
 * Content (Text Area)
   * id: content
 
+## Committees
+Committees section on the Engagements page. The section template is under template-parts/committees-section.php. No css was used for this.
+ 
+There are three fields:
+* Enable Committees Section (True/False)
+  * id: enable_committees_section
+* Committees Title (Text)
+  * id: committees_title
+* Committees Paragraph (Wysiwyg Editor)
+  * id: committees_paragraph
+
+## Opportunities
+Opportunities section on the Engagements page. The section template is under template-parts/opportunities-section.php. The corresponding css is in startertheme.css.
+
+There are 7 fields:
+* Enable Opportunities Section (True/False)
+  * id: enable_opportunities_section
+* Opportunities Title (Text)
+  * id: opportunities_title
+* Column One Title (Text)
+  * id: column_one_title
+* Column Two Title (Text)
+  * id: column_two_title
+* Column Three Title (Text)
+  * id: column_three_title
+* Column Four Title (Text)
+  * id: column_four_title
+* Opportunity (Repeater)
+  * id: opportunity
+  * Column 1 (Text Area)
+    * id: column_1
+  * Column 2 (Text Area)
+    * id: column_2
+  * Column 3 (Text Area)
+    * id: column_3
+  * Column 4 (Text Area)
+    * id: column_4
+
 </details>
