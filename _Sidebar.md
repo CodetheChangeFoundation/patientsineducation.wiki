@@ -1,3 +1,4 @@
+**Admin Documentation**
 * Home Page
   * [Notification Banner](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Notification-Banner)
   * [Carousel](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Carousel)
@@ -17,3 +18,5 @@
   * [Custom Fields](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Custom-Fields)
 * Extras
   * [Shortcodes](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Shortcodes)
+
+**Developer Documentation**
