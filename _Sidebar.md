@@ -1,6 +1,7 @@
 **Admin Documentation**
 * [Browser Compatibility](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Browser-Compatibility)
 * [Navigation Menu](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Navigation-Menu)
+* [Shortcodes](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Shortcodes)
 
 **Page Documentation**
 * Home Page
@@ -22,4 +23,3 @@
 
 **Developer Documentation**
 * [Custom Fields](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Custom-Fields)
-* [Shortcodes](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Shortcodes)
