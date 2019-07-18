@@ -1,4 +1,5 @@
 **Admin Documentation**
+* [Browser Compatibility](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Browser-Compatibility)
 * Home Page
   * [Notification Banner](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Notification-Banner)
   * [Carousel](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Carousel)
