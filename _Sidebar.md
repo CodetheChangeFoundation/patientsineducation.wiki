@@ -1,8 +1,8 @@
 **Admin Documentation**
 * [Browser Compatibility](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Browser-Compatibility)
+* [Navigation Menu](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Navigation-Menu)
 
 **Page Documentation**
-* [Navigation Menu](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Navigation-Menu)
 * Home Page
   * [Ticker](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Ticker)
   * [Carousel](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Carousel)
