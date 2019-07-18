@@ -1,7 +1,7 @@
 **Admin Documentation**
 * [Browser Compatibility](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Browser-Compatibility)
 * Home Page
-  * [Notification Banner](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Notification-Banner)
+  * [Ticker](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Ticker)
   * [Carousel](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Carousel)
 * About Page
   * [More About PIE](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/More-About-PIE)
