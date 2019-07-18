@@ -5,9 +5,9 @@ The upcoming event notification banner is only shown on the home page and can be
 3. Click "Update" on the right-hand sidebar
 
 Notes:
-* If no "Event Name" is specified, the banner will not be displayed
-* The "Event Date" is optional. If specified, the date will be preceded with "on"
-* If no "Button Text" is specified the button will not be displated
+* If no "Title" is specified, the banner will not be displayed
+* The "Date" is optional. If specified, the date will be preceded with "on"
+* If no "Button Text" is specified the button will not be displayed
 
 ### For developers:
 The upcoming event notification banner is implemented in `header.php` and uses custom fields which can be imported from `Theme Settings.json`. The code which creates the sidebar item for "Theme Settings" can be found in `theme-settings.php`.
