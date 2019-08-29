@@ -1,7 +1,7 @@
 # Welcome to the Patients in Education wiki!
 ## Table of Contents
 * General
-** [Browser Compatibility](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Browser-Compatibility)
+**[Browser Compatibility](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Browser-Compatibility)
 ** [Shortcodes](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Shortcodes)
 ** [Navigation Menu](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Navigation-Menu)
 ** [Footer](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Footer-and-Pre-Footer)
