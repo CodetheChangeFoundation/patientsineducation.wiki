@@ -8,4 +8,4 @@ Shortcodes can be used throughout the site on pages and posts to display custom 
 Shortcodes are implemented in `inc/shortcodes.php`.
 
 Note:
-* `[counter]` shortcode uses javascript to animate the number and is found in `assets/js/patients.js`
+* `[counter]` shortcode uses JavaScript to animate the number and is found in `assets/js/patients.js`
