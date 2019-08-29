@@ -10,7 +10,7 @@ After import, ensure that the e-mail addresses listed for all three forms are co
 Navigation between the three forms is accomplished using the nav-tabs feature in Bootstrap.
 
 The current code for the three forms is:
-## Request for Patients form code
+#### Request for Patients form code
 ```html
 <div class="container-fluid m-0 mt-3">
   <h4>Basic Information</h4>
@@ -95,7 +95,7 @@ The current code for the three forms is:
   [submit class:btn class:btn-primary]
 </div>
 ```
-### Mail
+##### Mail
 * Subject
   ```
   New Request for Patients from [full-name]
@@ -138,13 +138,13 @@ The current code for the three forms is:
   This e-mail was sent from the request for patients form on the Patients in Education website.
   ```
 
-### Additional Settings
+##### Additional Settings
 ```
 flamingo_email: "[email-address]"
 flamingo_name: "[full-name]"
 flamingo_subject: "New Request for Patients"
 ```
-## Request for Volunteers form code
+#### Request for Volunteers form code
 ```html
 <div class="container-fluid m-0 mt-3">
   <h4>Basic Information</h4>
@@ -225,7 +225,7 @@ flamingo_subject: "New Request for Patients"
   [submit class:btn class:btn-primary]
 </div>
 ```
-### Mail
+##### Mail
 * Subject
   ```
   New Request for Volunteers from [full-name]
@@ -266,14 +266,14 @@ flamingo_subject: "New Request for Patients"
   This e-mail was sent from the request for volunteers form on the Patients in Education website.
   ```
 
-### Additional Settings
+##### Additional Settings
 ```
 flamingo_email: "[email-address]"
 flamingo_name: "[full-name]"
 flamingo_subject: "New Request for Volunteers"
 ```
 
-## General Inquiry form code
+#### General Inquiry form code
 ```html
 <div class="container-fluid m-0 mt-3">
   <h4>General Inquiry</h4>
@@ -304,7 +304,7 @@ flamingo_subject: "New Request for Volunteers"
   [submit class:btn class:btn-primary]
 </div>
 ```
-### Mail
+##### Mail
 * Subject
   ```
   New General Inquiry from [full-name]
@@ -325,7 +325,7 @@ flamingo_subject: "New Request for Volunteers"
   This e-mail was sent from the general inquiry form on the Patients in Education website.
   ```
 
-### Additional Settings
+##### Additional Settings
 ```
 flamingo_email: "[email-address]"
 flamingo_name: "[full-name]"
