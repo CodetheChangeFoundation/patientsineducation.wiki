@@ -22,7 +22,7 @@ The template which displays the form is located at `template-parts/member-sign-u
   </div>
 </div>
 ```
-### Mail
+#### Mail
 * Subject
   ```
   New Member Sign Up from [member-name]
@@ -43,7 +43,7 @@ The template which displays the form is located at `template-parts/member-sign-u
   This e-mail was sent from the general inquiry form on the Patients in Education website.
   ```
 
-### Additional Settings
+#### Additional Settings
 ```
 flamingo_email: "[email]"
 flamingo_name: "[member-name]"
