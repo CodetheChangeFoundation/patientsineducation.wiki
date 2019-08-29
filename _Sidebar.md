@@ -1,11 +1,11 @@
 **General Documentation**
 * [Browser Compatibility](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Browser-Compatibility)
-* [Navigation Menu](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Navigation-Menu)
 * [Shortcodes](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Shortcodes)
-* [Custom Fields](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Custom-Fields)
+* [Navigation Menu](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Navigation-Menu)
 * [Footer and Pre Footer](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Footer-and-Pre-Footer)
 * Global Elements
   * [Under Navbar Section](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Under-Navbar-Section)
+* [Custom Fields](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Custom-Fields)
 
 **Page Specific Documentation**
 * Homepage
