@@ -1,9 +1,9 @@
-**Admin Documentation**
+**General Documentation**
 * [Browser Compatibility](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Browser-Compatibility)
 * [Navigation Menu](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Navigation-Menu)
 * [Shortcodes](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Shortcodes)
 
-**Page Documentation**
+**Page Specific Documentation**
 * Home Page
   * [Ticker](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Ticker)
   * [Carousel](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Carousel)
