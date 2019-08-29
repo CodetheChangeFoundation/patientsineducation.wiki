@@ -11,12 +11,10 @@
 * Homepage
   * [Ticker](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Ticker)
   * [Carousel](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Carousel)
-* About Us Page
-  * [More About PIE](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/More-About-PIE)
 * Members Page
   * [Directors Grid](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Directors-Grid)
   * [Members Sign Up Form](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Members-Sign-Up-Form)
 * Engagements Page
-  * [Projects Grid](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Project-Grid)
+  * [Project Grid](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Project-Grid)
 * Contact Us Page
   * [Contact Forms](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Contact-Forms)
