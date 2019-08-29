@@ -7,8 +7,8 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 ### Carousel
 * Pages used: Home
 * Description: Autorotating carousel
-* Template: `template-parts/carousel.php:209`
-* CSS: `assets/css/patients.css`
+* Template: `template-parts/carousel.php`
+* CSS: `assets/css/patients.css:209`
 * JS: N/A
 * Fields:
   * Enable Carousel (True/False)
