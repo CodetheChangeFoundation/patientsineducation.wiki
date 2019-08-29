@@ -9,7 +9,6 @@
 * [Custom Fields](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Custom-Fields)
 ### Pages
 * [Homepage](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Homepage)
-* [About](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/About)
 * [Members](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Members)
 * [Engagements](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Engagements)
 * [Contact](https://github.com/CodetheChangeFoundation/patientsineducation/wiki/Contact)
