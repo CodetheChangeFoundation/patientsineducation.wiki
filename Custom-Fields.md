@@ -40,7 +40,7 @@ Content of the custom fields can be changed by navigating to the appropriate pag
     * id: enable_help_section
   * Help Section Title (Text) **Required*
     * id: help_section_title
-Note that the fields below are combinations of (Image/Title/Text) for (Left/Middle/Right) columns  
+* Note that the fields below are combinations of (Image/Title/Text) for (Left/Middle/Right) columns  
   * Left Column Image (Image)
     * id: hs_left_column_image
   * Left Column Title (Text)
@@ -129,7 +129,7 @@ Note that the fields below are combinations of (Image/Title/Text) for (Left/Midd
 * Fields:
   * Enable Four Icon Section (True/False)
     * id: enable_four_icon_section
-Note that the fields below are combinations of (Image/Title/Text) for (Top Left/Top Right/Bottom Left/Bottom Right) parts
+* Note that the fields below are combinations of (Image/Title/Text) for (Top Left/Top Right/Bottom Left/Bottom Right) parts
   * Top Left Image (Image)
     * id: fi_top_left_image
   * Top Left Title (Text)
