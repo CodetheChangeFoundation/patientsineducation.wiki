@@ -234,7 +234,7 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 ### Engagement CPT Description
 * Pages used: Engagements
 * Description: Project/engagement description
-* Template: `content.php` **TODO**
+* Template: `inc/engagements-cpt.php`
 * CSS: N/A
 * Fields:
   * Short description (Text)
@@ -292,7 +292,7 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 ### Footer
 * Pages used: All pages
 * Description: Footer at the bottom of each page
-* Template: **TODO**
+* Template: `footer.php`
 * CSS: N/A
 * Fields:
   * Footer Left Column (Group)
@@ -325,7 +325,7 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 ### Theme Settings
 * Pages used: Home
 * Description: Ticker carousel
-* Template: **TODO**
+* Template: `inc/theme-settings.php`
 * CSS: N/A
 * Fields:
   * Home Page Ticker (Repeater)
@@ -340,7 +340,7 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 ### 404 Page
 * Pages used: 404
 * Description: 404 not found page
-* Template: **TODO**
+* Template: `404.php`
 * CSS: N/A
 * Fields:
   * 404 Page Content (Wysiwyg Editor)
