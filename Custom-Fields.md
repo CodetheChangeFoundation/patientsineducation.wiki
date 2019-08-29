@@ -7,8 +7,9 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 ### Carousel
 * Pages used: Home
 * Description: Autorotating carousel
-* Template: `template-parts/carousel.php`
-* CSS: N/A
+* Template: `template-parts/carousel.php:209`
+* CSS: `assets/css/patients.css`
+* JS: N/A
 * Fields:
   * Enable Carousel (True/False)
     * id: enable_carousel
@@ -22,6 +23,7 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Description: Paragraph title and content
 * Template: `template-parts/paragraph.php`
 * CSS: N/A
+* JS: N/A
 * Fields:
   * Enable Paragraph Content (True/False)
     * id: enable_paragraph
@@ -34,7 +36,8 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Pages used: Home
 * Description: Section with three icons and accompanying titles and text
 * Template: `template-parts/help-section.php`
-* CSS: N/A
+* CSS: `assets/css/patients.css:224`
+* JS: N/A
 * Fields:
   * Enable Help Section Content (True/False)
     * id: enable_help_section
@@ -64,7 +67,8 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Pages used: Home
 * Description: Outreach highlights displaying 3 most recent, the rest get archived (hidden unless button is clicked)
 * Template: `template-parts/outreach.php`
-* CSS: N/A
+* CSS: `assets/css/patients.css:215`
+* JS: `assets/js/patients.js:61`
 * Fields:
   * Enable Outreach Section (True/False)
     * id: enable_outreach_section
@@ -84,6 +88,7 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Description: Extra content section
 * Template: `template-parts/committees-section.php`
 * CSS: N/A
+* JS: N/A
 * Fields:
   * Enable Committees Section (True/False)
     * id: enable_committees_section
@@ -97,6 +102,7 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Description: Table of upcoming opportunities with a title
 * Template: `template-parts/opportunities-section.php`
 * CSS: N/A
+* JS: N/A
 * Fields:
   * Enable Opportunities Section (True/False)
     * id: enable_opportunities_section
@@ -125,7 +131,8 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Pages used: About
 * Description: Grid of four icons with accompanying titles and text
 * Template: `template-parts/four-icon-section.php`
-* CSS: N/A
+* CSS: `assets/css/patients.css:241`
+* JS: N/A
 * Fields:
   * Enable Four Icon Section (True/False)
     * id: enable_four_icon_section
@@ -159,7 +166,8 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Pages used: About
 * Description: Alternating text and picture section
 * Template: `template-parts/more-about-pie.php`
-* CSS: N/A
+* CSS: `assets/css/patients.css:343`
+* JS: N/A
 * Fields:
   * Enable More About PIE (True/False)
     * id: enable_more_about_pie
@@ -179,6 +187,7 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Description: Member sign up form with title
 * Template: `template-parts/member-sign-up.php`
 * CSS: N/A
+* JS: N/A
 * Fields:
   * Enable Member Sign Up (True/False)
     * id: enable_member_sign_up
@@ -191,7 +200,8 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Pages used: Members
 * Description: Animated grid of board of directors
 * Template: `template-parts/directors.php`
-* CSS: N/A
+* CSS: `assets/css/patients.css:394`
+* JS: N/A
 * Fields:
   * Enable Directors Grid (True/False)
     * id: enable_directors_grid
@@ -212,7 +222,8 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Pages used: Members
 * Description: Table of organizations that PIE works with
 * Template: `template-parts/organizations-section.php`
-* CSS: N/A
+* CSS: `assets/css/patients.css:252`
+* JS: N/A
 * Fields:
   * Enable Organizations Section Content (True/False)
     * id: enable_organizations
@@ -235,7 +246,8 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Pages used: Engagements
 * Description: Project/engagement description
 * Template: `inc/engagements-cpt.php`
-* CSS: N/A
+* CSS: `assets/css/patients.css:266`
+* JS: `assets/js/patients.js:17`
 * Fields:
   * Short description (Text)
     * id: short_description
@@ -262,7 +274,8 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Pages used: Contact
 * Description: Different contact forms
 * Template: `template-parts/contact-forms.php`
-* CSS: N/A
+* CSS: `assets/css/patients.css:437`
+* JS: `assets/js/patients.js:86`
 * Fields:
   * Form 1 (Group)
     * id: form_1
@@ -293,7 +306,8 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Pages used: All pages
 * Description: Footer at the bottom of each page
 * Template: `footer.php`
-* CSS: N/A
+* CSS: `assets/css/patients.css:448`
+* JS: N/A
 * Fields:
   * Footer Left Column (Group)
     * id: footer_left_column
@@ -326,7 +340,8 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Pages used: Home
 * Description: Ticker carousel
 * Template: `inc/theme-settings.php`
-* CSS: N/A
+* CSS: `assets/css/patients.css:87`
+* JS: N/A
 * Fields:
   * Home Page Ticker (Repeater)
     * id: home_page_ticker
@@ -342,6 +357,7 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Description: 404 not found page
 * Template: `404.php`
 * CSS: N/A
+* JS: N/A
 * Fields:
   * 404 Page Content (Wysiwyg Editor)
     * id: 404_page_content
