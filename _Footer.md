@@ -1,1 +1,1 @@
-[Patients in Education](https://patientsineducation.org/). Developed by [Code the Change Foundation](http://codethechange.ca/)
+[Patients in Education](https://patientsineducation.org/). Developed by the [Code the Change Foundation](http://codethechange.ca/).
