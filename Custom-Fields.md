@@ -10,6 +10,12 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Template: `template-parts/carousel.php`
 * CSS: N/A
 * Fields:
+  * Enable Carousel (True/False)
+    * id: enable_carousel
+  * Carousel Image (Repeater)
+    * id: carousel_image
+      * image (Image) **Required**
+        * id: image
 
 ### Paragraph
 * Pages used: Home, About
@@ -18,7 +24,7 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * CSS: N/A
 * Fields:
   * Enable Paragraph Content (True/False)
-    * id: enable_paragraph_cf
+    * id: enable_paragraph
   * Paragraph Title (Text) **Required**
     * id: paragraph_title
   * Paragraph Content (Wysiwyg Editor)
@@ -30,34 +36,29 @@ Content of the custom fields can be changed by navigating to the appropriate pag
 * Template: `template-parts/help-section.php`
 * CSS: N/A
 * Fields:
-
-Three icon section on the Home page. The section template is under template-parts/help-section.php. The corresponding css is in startertheme.css.  
-
-There are 11 fields:
-* Enable Help Section Content (True/False)
-  * id: enable_help_section_cf
-* Help Section Title (Text)
-  * id: help_section_title  
-
+  * Enable Help Section Content (True/False)
+    * id: enable_help_section
+  * Help Section Title (Text) **Required*
+    * id: help_section_title
 Note that the fields below are combinations of (Image/Title/Text) for (Left/Middle/Right) columns  
-* Left Column Image (Image)
-  * id: hs_left_column_image
-* Left Column Title (Text)
-  * id: hs_left_column_title
-* Left Column Text (Wysiwyg Editor)
-  * id: hs_left_column_text
-* Middle Column Image (Image)
-  * id: hs_middle_column_image
-* Middle Column Title (Text)
-  * id: hs_middle_column_title
-* Middle Column Text (Wysiwyg Editor)
-  * id: hs_middle_column_text
-* Right Column Image (Image)
-  * id: hs_right_column_image
-* Right Column Title (Text)
-  * id: hs_right_column_title
-* Right Column Text (Wysiwyg Editor)
-  * id: hs_right_column_text
+  * Left Column Image (Image)
+    * id: hs_left_column_image
+  * Left Column Title (Text)
+    * id: hs_left_column_title
+  * Left Column Text (Wysiwyg Editor)
+    * id: hs_left_column_text
+  * Middle Column Image (Image)
+    * id: hs_middle_column_image
+  * Middle Column Title (Text)
+    * id: hs_middle_column_title
+  * Middle Column Text (Wysiwyg Editor)
+    * id: hs_middle_column_text
+  * Right Column Image (Image)
+    * id: hs_right_column_image
+  * Right Column Title (Text)
+    * id: hs_right_column_title
+  * Right Column Text (Wysiwyg Editor)
+    * id: hs_right_column_text
 
 ### Outreach Section
 * Pages used: Home
@@ -65,6 +66,18 @@ Note that the fields below are combinations of (Image/Title/Text) for (Left/Midd
 * Template: `template-parts/outreach.php`
 * CSS: N/A
 * Fields:
+  * Enable Outreach Section (True/False)
+    * id: enable_outreach_section
+  * Outreach Title (Text)
+    * id: outreach_title
+  * Outreach (Repeater)
+    * id: outreach
+      * Image (Image) **Required**
+        * id: image
+      * Title (Text)
+        * id: title
+      * Content (Wysiswyg Editor) **Required**
+        * id: content
 
 ### Committees
 * Pages used: Engagements
@@ -72,16 +85,12 @@ Note that the fields below are combinations of (Image/Title/Text) for (Left/Midd
 * Template: `template-parts/committees-section.php`
 * CSS: N/A
 * Fields:
-
-Committees section on the Engagements page. The section template is under template-parts/committees-section.php. No css was used for this.
- 
-There are three fields:
-* Enable Committees Section (True/False)
-  * id: enable_committees_section
-* Committees Title (Text)
-  * id: committees_title
-* Committees Paragraph (Wysiwyg Editor)
-  * id: committees_paragraph
+  * Enable Committees Section (True/False)
+    * id: enable_committees_section
+  * Committees Title (Text)
+    * id: committees_title
+  * Committees Paragraph (Wysiwyg Editor)
+    * id: committees_paragraph
 
 ### Opportunities
 * Pages used: Engagements
@@ -89,32 +98,28 @@ There are three fields:
 * Template: `template-parts/opportunities-section.php`
 * CSS: N/A
 * Fields:
-
-Opportunities section on the Engagements page. The section template is under template-parts/opportunities-section.php. The corresponding css is in startertheme.css.
-
-There are 7 fields:
-* Enable Opportunities Section (True/False)
-  * id: enable_opportunities_section
-* Opportunities Title (Text)
-  * id: opportunities_title
-* Column One Title (Text)
-  * id: column_one_title
-* Column Two Title (Text)
-  * id: column_two_title
-* Column Three Title (Text)
-  * id: column_three_title
-* Column Four Title (Text)
-  * id: column_four_title
-* Opportunity (Repeater)
-  * id: opportunity
-  * Column 1 (Text Area)
-    * id: column_1
-  * Column 2 (Text Area)
-    * id: column_2
-  * Column 3 (Text Area)
-    * id: column_3
-  * Column 4 (Text Area)
-    * id: column_4
+  * Enable Opportunities Section (True/False)
+    * id: enable_opportunities_section
+  * Opportunities Title (Text)
+    * id: opportunities_title
+  * Column One Title (Text)
+    * id: column_one_title
+  * Column Two Title (Text)
+    * id: column_two_title
+  * Column Three Title (Text)
+    * id: column_three_title
+  * Column Four Title (Text)
+    * id: column_four_title
+  * Opportunity (Repeater)
+    * id: opportunity
+      * Column 1 (Text Area)
+        * id: column_1
+      * Column 2 (Text Area)
+        * id: column_2
+      * Column 3 (Text Area)
+        * id: column_3
+      * Column 4 (Text Area)
+        * id: column_4
 
 ### Four icon section
 * Pages used: About
@@ -122,38 +127,33 @@ There are 7 fields:
 * Template: `template-parts/four-icon-section.php`
 * CSS: N/A
 * Fields:
-
-Four icon section on the About page. The section template is under template-parts/four-icon-section.php. The corresponding css is in startertheme.css.  
-
-There are 13 fields:
-* Enable Four Icon Section (True/False)
-  * id: enable_four_icon_section_cf 
-
+  * Enable Four Icon Section (True/False)
+    * id: enable_four_icon_section
 Note that the fields below are combinations of (Image/Title/Text) for (Top Left/Top Right/Bottom Left/Bottom Right) parts
-* Top Left Image (Image)
-  * id: fi_top_left_image
-* Top Left Title (Text)
-  * id: fi_top_left_title
-* Top Left Text (Wysiwyg Editor)
-  * id: fi_top_left_text
-* Top Right Image (Image)
-  * id: fi_top_right_image
-* Top Right Title (Text)
-  * id: fi_top_right_title
-* Top Right Text (Wysiwyg Editor)
-  * id: fi_top_right_text
-* Bottom Left Image (Image)
-  * id: fi_bottom_left_image
-* Bottom Left Title (Text)
-  * id: fi_bottom_left_title
-* Bottom Left Text (Wysiwyg Editor)
-  * id: fi_bottom_left_text
-* Bottom Right Image (Image)
-  * id: fi_bottom_right_image
-* Bottom Right Title (Text)
-  * id: fi_bottom_right_title
-* Bottom Right Text (Wysiwyg Editor)
-  * id: fi_bottom_right_text
+  * Top Left Image (Image)
+    * id: fi_top_left_image
+  * Top Left Title (Text)
+    * id: fi_top_left_title
+  * Top Left Text (Wysiwyg Editor)
+    * id: fi_top_left_text
+  * Top Right Image (Image)
+    * id: fi_top_right_image
+  * Top Right Title (Text)
+    * id: fi_top_right_title
+  * Top Right Text (Wysiwyg Editor)
+    * id: fi_top_right_text
+  * Bottom Left Image (Image)
+    * id: fi_bottom_left_image
+  * Bottom Left Title (Text)
+    * id: fi_bottom_left_title
+  * Bottom Left Text (Wysiwyg Editor)
+    * id: fi_bottom_left_text
+  * Bottom Right Image (Image)
+    * id: fi_bottom_right_image
+  * Bottom Right Title (Text)
+    * id: fi_bottom_right_title
+  * Bottom Right Text (Wysiwyg Editor)
+    * id: fi_bottom_right_text
 
 ### More About PIE
 * Pages used: About
@@ -161,26 +161,18 @@ Note that the fields below are combinations of (Image/Title/Text) for (Top Left/
 * Template: `template-parts/more-about-pie.php`
 * CSS: N/A
 * Fields:
-
-More about PIE on the About us page. The section template is under template-parts/more-about-pie.php. The corresponding css is in startertheme.css.  
-
-There are 4 fields:
-* More about us 1 (Group)
-  * id: more_about_us_1
-* More about us 2 (Group)
-  * id: more_about_us_2
-* More about us 3 (Group)
-  * id: more_about_us_3
-* More about us 4 (Group)
-  * id: more_about_us_4
-
-Note that each group contains 3 fields:
-* Thumbnail (Image)
-  * id: thumbnail
-* Title (Text)
-  * id: title
-* Content (Text Area)
-  * id: content
+  * Enable More About PIE (True/False)
+    * id: enable_more_about_pie
+  * Title (Text)
+    * id: more_about_pie_title
+  * More About PIE (Repeater)
+    * id: more_about_pie
+      * Image (Image) **Required**
+        * id: image
+      * Title (Text)
+        * id: title
+      * Content (Wysiwyg Editor) **Required**
+        * id: content
 
 ### Member Sign Up
 * Pages used: Members
@@ -188,6 +180,12 @@ Note that each group contains 3 fields:
 * Template: `template-parts/member-sign-up.php`
 * CSS: N/A
 * Fields:
+  * Enable Member Sign Up (True/False)
+    * id: enable_member_sign_up
+  * Form Title (Text)
+    * id: member_sign_up_form_title
+  * Contact Form 7 Shortcode (Text)
+    * id: member_sign_up_contact_form_7_shortcode
 
 ### Board of Directors
 * Pages used: Members
@@ -195,6 +193,20 @@ Note that each group contains 3 fields:
 * Template: `template-parts/directors.php`
 * CSS: N/A
 * Fields:
+  * Enable Directors Grid (True/False)
+    * id: enable_directors_grid
+  * Board of Directors Title (Text)
+    * id: board_of_directors_title
+  * Director (Repeater)
+    * id: director
+      * Director's Image (Image) **Required**
+        * id: image
+      * Director's Name (Text) **Required**
+        * id: name
+      * Director's Link (Link)
+        * id: link
+      * Director's Description (Text Area) **Required**
+        * id: description
 
 ### Organizations
 * Pages used: Members
@@ -202,71 +214,49 @@ Note that each group contains 3 fields:
 * Template: `template-parts/organizations-section.php`
 * CSS: N/A
 * Fields:
-
-Four icon section on the Members page. The section template is under template-parts/organizations-section.php. The corresponding css is in startertheme.css.
-
-There are 22 fields:
-* Enable Organizations Section Content (True/False)
-  * id: enable_organizations_section_content_cf 
-* Organizations Title (Text)
-  * id: os_organizations_title
-* Organization Subtitle Left (Text)
-  * id: os_organization_subtitle_left
-* Organization Subtitle Right (Text)
-  * id: os_organization_subtitle_right
-
-Note that the fields below are (Image/Text/Url) for each organization
-* Organization Image 1 (Image)
-  * id: os_organization_image_1
-* Organization Name 1 (Text)
-  * id: os_organization_name_1
-* Organization Website 1 (Url)
-  * id: os_organization_website_1
-* Organization Image 2 (Image)
-  * id: os_organization_image_2
-* Organization Name 2 (Text)
-  * id: os_organization_name_2
-* Organization Website 2 (Url)
-  * id: os_organization_website_2
-* Organization Image 3 (Image)
-  * id: os_organization_image_3
-* Organization Name 3 (Text)
-  * id: os_organization_name_3
-* Organization Website 3 (Url)
-  * id: os_organization_website_3
-* Organization Image 4 (Image)
-  * id: os_organization_image_4
-* Organization Name 4 (Text)
-  * id: os_organization_name_4
-* Organization Website 4 (Url)
-  * id: os_organization_website_4
-* Organization Image 5 (Image)
-  * id: os_organization_image_5
-* Organization Name 5 (Text)
-  * id: os_organization_name_5
-* Organization Website 5 (Url)
-  * id: os_organization_website_5
-* Organization Image 6 (Image)
-  * id: os_organization_image_6
-* Organization Name 6 (Text)
-  * id: os_organization_name_6
-* Organization Website 6 (Url)
-  * id: os_organization_website_6
+  * Enable Organizations Section Content (True/False)
+    * id: enable_organizations
+  * Organizations Title (Text)
+    * id: organizations_title
+  * Organization Subtitle Left (Text)
+    * id: organization_subtitle_left
+  * Organization Subtitle Right (Text)
+    * id: organization_subtitle_right
+  * Organization (Repeater)
+    * id: organization
+      * Name (Text) **Required**
+        * id: name
+      * Image (Image)
+        * id: image
+      * Website Link (Link)
+        * id: website_link
 
 ### Engagement CPT Description
 * Pages used: Engagements
 * Description: Project/engagement description
-* Template: `template-parts/engagements-grid.php`
+* Template: `content.php` **TODO**
 * CSS: N/A
 * Fields:
-
-Project description on the Engagement page. The section template is under content.php. The corresponding css is in startertheme.css.  
-
-There are 2 fields:
-* Leading Sentence (Text)
-  * id: leading_sentence
-* Paragraph (Text area)
-  * id: paragraph
+  * Short description (Text)
+    * id: short_description
+  * Long description (Wysiwyg Editor)
+    * id: long_description
+  * Engagement link (Link)
+    * id: link
+  * Engagement type (Text)
+    * id: engagement_type
+  * Engagement requestor (Text)
+    * id: requestor
+  * Date of engagement (Date Picker)
+    * id: engagement_date
+  * Preferred contact method (Text)
+    * id: contact_method
+  * Program or affiliation (Text)
+    * id: program
+  * Number of patients requested (Number)
+    * id: patients_requested
+  * Commitment (Text)
+    * id: commitment
 
 ### Contact Forms
 * Pages used: Contact
@@ -274,24 +264,86 @@ There are 2 fields:
 * Template: `template-parts/contact-forms.php`
 * CSS: N/A
 * Fields:
+  * Form 1 (Group)
+    * id: form_1
+      * Enable (True/False)
+        * id: enable
+      * Title (Text)
+        * id: title
+      * Shortcode (Text)
+        * id: shortcode
+  * Form 2 (Group)
+    * id: form_2
+      * Enable (True/False)
+        * id: enable
+      * Title (Text)
+        * id: title
+      * Shortcode (Text)
+        * id: shortcode
+  * Form 3 (Group)
+    * id: form_3
+      * Enable (True/False)
+        * id: enable
+      * Title (Text)
+        * id: title
+      * Shortcode (Text)
+        * id: shortcode
 
 ### Footer
 * Pages used: All pages
 * Description: Footer at the bottom of each page
 * Template: **TODO**
 * CSS: N/A
-* Fields: **TODO**
+* Fields:
+  * Footer Left Column (Group)
+    * id: footer_left_column
+      * Title (Text)
+        * id: title
+      * Content (Text Area)
+        * id: content
+  * Footer Middle Column (Group)
+    * id: footer_middle_column
+      * Title (Text)
+        * id: title
+      * Content (Text Area)
+        * id: content
+  * Footer Right Column (Group)
+    * id: footer_right_column
+      * Title (Text)
+        * id: title
+      * Facebook Link (Link)
+        * id: facebook_link
+      * Twitter Link (Link)
+        * id: twitter_link
+      * Email Address (Email)
+        * id: email_address
+      * Button Label (Text)
+        * id: button_label
+      * Button Link (Link)
+        * id: button_link
 
 ### Theme Settings
 * Pages used: Home
 * Description: Ticker carousel
 * Template: **TODO**
 * CSS: N/A
-* Fields: **TODO**
+* Fields:
+  * Home Page Ticker (Repeater)
+    * id: home_page_ticker
+      * Title (Text)
+        * id: title
+      * Date (Date Picker)
+        * id: date
+      * Button (Link)
+        * id: button
 
 ### 404 Page
 * Pages used: 404
 * Description: 404 not found page
 * Template: **TODO**
 * CSS: N/A
-* Fields: **TODO**
+* Fields:
+  * 404 Page Content (Wysiwyg Editor)
+    * id: 404_page_content
+  * 404 Page Button (Link)
+    * id: 404_page_button
