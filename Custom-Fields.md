@@ -1,19 +1,36 @@
-## Custom fields used on the website
+### Advanced Custom Fields
+To connect the code with the WordPress admin panel, the [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/) plugin was used.<br/>
+Content of the custom fields can be changed by navigating to the appropriate page on the WordPress admin panel, scrolling until you see the custom field, making sure the field is enabled (checkbox), and editing the content of the field. To hide a field, disable it by navigating to the appropriate page on the WordPress admin panel, scrolling until you see the custom field, and unchecking `enable`. To save any changes, click "Update" on the top right.
 
-Content of the custom fields can be changed by navigating to the appropriate page on the wordpress admin page, scrolling until you see the custom field, making sure the field is enabled (check box), and editing the content of the field. To hide a field, disable it by navigating to the appropriate page on the wordpress admin page, scrolling until you see the custom field, and unchecking enable. To save any changes, click "Update" on the top right.   
+## List of Custom Fields
 
-## Paragraph
-Paragraph title and content on the Home and About pages. The section template is under template-parts/paragraph.php. No css was used for this.  
- 
-There are three fields:
-* Enable Paragraph Content (True/False)
-  * id: enable_paragraph_cf
-* Paragraph Title *Required (Text)
-  * id: paragraph_title
-* Paragraph Content (Wysiwyg Editor)
-  * id: paragraph_content
+### Carousel
+* Pages used: Home
+* Description: Unlimited autorotating carousel
+* Template: `template-parts/carousel.php`
+* CSS: N/A
+* Fields:
 
-## Three icon section on homepage
+### Paragraph
+* Pages used: Home, About
+* Description: Paragraph title and content
+* Template: `template-parts/paragraph.php`
+* CSS: N/A
+* Fields:
+  * Enable Paragraph Content (True/False)
+    * id: enable_paragraph_cf
+  * Paragraph Title (Text) **Required**
+    * id: paragraph_title
+  * Paragraph Content (Wysiwyg Editor)
+    * id: paragraph_content
+
+### PIE Helps Section
+* Pages used: Home
+* Description: Section with three icons and accompanying titles and text
+* Template: `template-parts/help-section.php`
+* CSS: N/A
+* Fields:
+
 Three icon section on the Home page. The section template is under template-parts/help-section.php. The corresponding css is in startertheme.css.  
 
 There are 11 fields:
@@ -42,7 +59,70 @@ Note that the fields below are combinations of (Image/Title/Text) for (Left/Midd
 * Right Column Text (Wysiwyg Editor)
   * id: hs_right_column_text
 
-## Four icon section
+### Outreach Section
+* Pages used: Home
+* Description: Outreach highlights displaying 3 most recent, the rest get archived (hidden unless button is clicked)
+* Template: `template-parts/outreach.php`
+* CSS: N/A
+* Fields:
+
+### Committees
+* Pages used: Engagements
+* Description: Extra content section
+* Template: `template-parts/committees-section.php`
+* CSS: N/A
+* Fields:
+
+Committees section on the Engagements page. The section template is under template-parts/committees-section.php. No css was used for this.
+ 
+There are three fields:
+* Enable Committees Section (True/False)
+  * id: enable_committees_section
+* Committees Title (Text)
+  * id: committees_title
+* Committees Paragraph (Wysiwyg Editor)
+  * id: committees_paragraph
+
+### Opportunities
+* Pages used: Engagements
+* Description: Table of upcoming opportunities with a title
+* Template: `template-parts/opportunities-section.php`
+* CSS: N/A
+* Fields:
+
+Opportunities section on the Engagements page. The section template is under template-parts/opportunities-section.php. The corresponding css is in startertheme.css.
+
+There are 7 fields:
+* Enable Opportunities Section (True/False)
+  * id: enable_opportunities_section
+* Opportunities Title (Text)
+  * id: opportunities_title
+* Column One Title (Text)
+  * id: column_one_title
+* Column Two Title (Text)
+  * id: column_two_title
+* Column Three Title (Text)
+  * id: column_three_title
+* Column Four Title (Text)
+  * id: column_four_title
+* Opportunity (Repeater)
+  * id: opportunity
+  * Column 1 (Text Area)
+    * id: column_1
+  * Column 2 (Text Area)
+    * id: column_2
+  * Column 3 (Text Area)
+    * id: column_3
+  * Column 4 (Text Area)
+    * id: column_4
+
+### Four icon section
+* Pages used: About
+* Description: Grid of four icons with accompanying titles and text
+* Template: `template-parts/four-icon-section.php`
+* CSS: N/A
+* Fields:
+
 Four icon section on the About page. The section template is under template-parts/four-icon-section.php. The corresponding css is in startertheme.css.  
 
 There are 13 fields:
@@ -75,7 +155,54 @@ Note that the fields below are combinations of (Image/Title/Text) for (Top Left/
 * Bottom Right Text (Wysiwyg Editor)
   * id: fi_bottom_right_text
 
-## Organizations we work with
+### More About PIE
+* Pages used: About
+* Description: Alternating text and picture section
+* Template: `template-parts/more-about-pie.php`
+* CSS: N/A
+* Fields:
+
+More about PIE on the About us page. The section template is under template-parts/more-about-pie.php. The corresponding css is in startertheme.css.  
+
+There are 4 fields:
+* More about us 1 (Group)
+  * id: more_about_us_1
+* More about us 2 (Group)
+  * id: more_about_us_2
+* More about us 3 (Group)
+  * id: more_about_us_3
+* More about us 4 (Group)
+  * id: more_about_us_4
+
+Note that each group contains 3 fields:
+* Thumbnail (Image)
+  * id: thumbnail
+* Title (Text)
+  * id: title
+* Content (Text Area)
+  * id: content
+
+### Member Sign Up
+* Pages used: Members
+* Description: Member sign up form with title
+* Template: `template-parts/member-sign-up.php`
+* CSS: N/A
+* Fields:
+
+### Board of Directors
+* Pages used: Members
+* Description: Animated grid of board of directors
+* Template: `template-parts/directors.php`
+* CSS: N/A
+* Fields:
+
+### Organizations
+* Pages used: Members
+* Description: Table of organizations that PIE works with
+* Template: `template-parts/organizations-section.php`
+* CSS: N/A
+* Fields:
+
 Four icon section on the Members page. The section template is under template-parts/organizations-section.php. The corresponding css is in startertheme.css.
 
 There are 22 fields:
@@ -126,7 +253,13 @@ Note that the fields below are (Image/Text/Url) for each organization
 * Organization Website 6 (Url)
   * id: os_organization_website_6
 
-## Project Description
+### Engagement CPT Description
+* Pages used: Engagements
+* Description: Project/engagement description
+* Template: `template-parts/engagements-grid.php`
+* CSS: N/A
+* Fields:
+
 Project description on the Engagement page. The section template is under content.php. The corresponding css is in startertheme.css.  
 
 There are 2 fields:
@@ -135,63 +268,30 @@ There are 2 fields:
 * Paragraph (Text area)
   * id: paragraph
 
-## More About PIE
-More about PIE on the About us page. The section template is under template-parts/more-about-pie.php. The corresponding css is in startertheme.css.  
+### Contact Forms
+* Pages used: Contact
+* Description: Different contact forms
+* Template: `template-parts/contact-forms.php`
+* CSS: N/A
+* Fields:
 
-There are 4 fields:
-* More about us 1 (Group)
-  * id: more_about_us_1
-* More about us 2 (Group)
-  * id: more_about_us_2
-* More about us 3 (Group)
-  * id: more_about_us_3
-* More about us 4 (Group)
-  * id: more_about_us_4
+### Footer
+* Pages used: All pages
+* Description: Footer at the bottom of each page
+* Template: **TODO**
+* CSS: N/A
+* Fields: **TODO**
 
-Note that each group contains 3 fields:
-* Thumbnail (Image)
-  * id: thumbnail
-* Title (Text)
-  * id: title
-* Content (Text Area)
-  * id: content
+### Theme Settings
+* Pages used: Home
+* Description: Ticker carousel
+* Template: **TODO**
+* CSS: N/A
+* Fields: **TODO**
 
-## Committees
-Committees section on the Engagements page. The section template is under template-parts/committees-section.php. No css was used for this.
- 
-There are three fields:
-* Enable Committees Section (True/False)
-  * id: enable_committees_section
-* Committees Title (Text)
-  * id: committees_title
-* Committees Paragraph (Wysiwyg Editor)
-  * id: committees_paragraph
-
-## Opportunities
-Opportunities section on the Engagements page. The section template is under template-parts/opportunities-section.php. The corresponding css is in startertheme.css.
-
-There are 7 fields:
-* Enable Opportunities Section (True/False)
-  * id: enable_opportunities_section
-* Opportunities Title (Text)
-  * id: opportunities_title
-* Column One Title (Text)
-  * id: column_one_title
-* Column Two Title (Text)
-  * id: column_two_title
-* Column Three Title (Text)
-  * id: column_three_title
-* Column Four Title (Text)
-  * id: column_four_title
-* Opportunity (Repeater)
-  * id: opportunity
-  * Column 1 (Text Area)
-    * id: column_1
-  * Column 2 (Text Area)
-    * id: column_2
-  * Column 3 (Text Area)
-    * id: column_3
-  * Column 4 (Text Area)
-    * id: column_4
-
-</details>
+### 404 Page
+* Pages used: 404
+* Description: 404 not found page
+* Template: **TODO**
+* CSS: N/A
+* Fields: **TODO**
