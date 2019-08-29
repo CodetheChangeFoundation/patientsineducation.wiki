@@ -1,7 +1,6 @@
 # Supported Browsers
-```txt
-# https://github.com/browserslist/browserslist#readme
-
+(https://github.com/browserslist/browserslist#readme)
+```
 >= 1%
 last 1 major version
 not dead
